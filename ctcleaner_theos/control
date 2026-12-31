@@ -1,0 +1,9 @@
+Package: com.ct.cleaner
+Name: CtCleaner
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: SaandanYan
+Author: SaandanYan
+Description: Clean ads and extra UI elements for CtClient.

@@ -1,0 +1,12 @@
+Package: com.ct.cleaner
+Name: CtCleaner
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: 飘散的烟
+Author: 飘散的烟
+Description: 中国电信 App 清理插件。登录完成即提前进首页、缩短广告读秒；
+  隐藏首页活动横幅、AI 助理卡与数字人楼层，余额卡与信息流上移补位消留白；
+  我的页隐藏服务足迹行、默认选中已订业务并左移补位、隐藏精选标签；
+  设置页剔除三条合规清单行；底栏隐藏星播客 Tab 并均分重排其余按钮。

@@ -1,0 +1,9 @@
+Package: com.ct.probe
+Name: CtProbe
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: mobilesubstrate
+Maintainer: SaandanYan
+Author: SaandanYan
+Description: Theos-built loader probe for CtClient diagnosis.
